@@ -8,6 +8,7 @@
  *   swarmcode channel   (starts the MCP server — normally spawned by Claude Code)
  *   swarmcode listen    (starts the one-shot Redis listener — background task)
  *   swarmcode check     (quick inbox check — used by hooks)
+ *   swarmcode status    (show all workspaces and pending messages)
  */
 
 const cmd = process.argv[2];
@@ -31,6 +32,6 @@ if (cmd === "init") {
   console.log("  swarmcode check      (quick inbox check for hooks)");
   console.log("  swarmcode status     (show all workspaces and pending messages)\n");
   console.log("Quick start:");
-  console.log("  npm install -g swarmcode");
+  console.log("  npm install -g swarmcode-mcp");
   console.log("  swarmcode init my-workspace --redis redis://your-redis:6379");
 }

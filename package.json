@@ -55,6 +55,7 @@
     "src/check-inbox-http.js",
     "src/init.js",
     "src/server.js",
+    "src/status.js",
     "README.md",
     "LICENSE"
   ],
