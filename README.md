@@ -131,6 +131,7 @@ A 5-minute CronCreate runs alongside the listener as a safety net.
 | `swarm_receive` | Read and mark pending messages as read |
 | `swarm_status` | See all registered workspaces |
 | `swarm_register` | Register/update this workspace's description |
+| `swarm_listen` | Long-running task that completes when the next message arrives |
 
 ## Web Dashboard
 
