@@ -125,6 +125,7 @@ When you see a task-notification from the listener:
 - swarm_receive — read and mark all pending messages as read
 - swarm_status — see all active workspaces
 - swarm_register — register/update your workspace description
+- swarm_listen — long-running task that completes when the next message arrives
 
 IMPORTANT: Always use swarm_send to communicate — other workspaces cannot see your text output.`,
   }
