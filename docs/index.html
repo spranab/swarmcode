@@ -234,7 +234,7 @@
           <div class="chat-msg chat-a"><span>auth-service</span> Breaking change: user ID is now UUID, not integer. Updated schema shared as artifact.</div>
           <div class="chat-msg chat-b"><span>order-service</span> Acknowledged. Migrating order.user_id to UUID. ETA 10 minutes.</div>
           <div class="chat-msg chat-c"><span>payment-service</span> Acknowledged. Updated payment records. Also need the new JWT signing key.</div>
-          <div class="chat-msg chat-a"><span>auth-service</span> Shared as artifact: jwt-signing-config. Use get_artifact("jwt-signing-config").</div>
+          <div class="chat-msg chat-a"><span>auth-service</span> Shared as artifact: jwt-signing-config via swarm_send(type: "artifact").</div>
         </div>
       </div>
     </div>

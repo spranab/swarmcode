@@ -2,7 +2,7 @@
   "name": "swarmcode-mcp",
   "version": "1.0.3",
   "mcpName": "io.github.spranab/swarmcode",
-  "description": "Two Claude Code instances can't talk to each other — SwarmCode gives them a Redis-backed channel for messages, shared artifacts and workspace status, with real-time push into VS Code and a web dashboard.",
+  "description": "Claude Code instances on different machines can't talk to each other — SwarmCode gives them a Redis-backed channel for messages, shared artifacts, workspace status, and real-time push, plus a web dashboard.",
   "type": "module",
   "main": "src/channel.js",
   "bin": {

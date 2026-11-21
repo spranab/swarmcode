@@ -3,7 +3,7 @@
 Real-time communication between Claude Code instances across machines and workspaces.
 
 ## Architecture
-- `src/channel.js` - MCP server with swarm_send/receive/status/register tools + Redis pub/sub
+- `src/channel.js` - MCP server with swarm_send/receive/status/register/listen tools + Redis pub/sub
 - `src/listener.js` - One-shot Redis listener for background task notifications
 - `src/check-inbox-http.js` - Hook script for inbox check on each prompt
 - `src/init.js` - CLI to initialize any workspace in one command
