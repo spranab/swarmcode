@@ -18,7 +18,7 @@ Real-time communication between Claude Code instances across machines and worksp
 
 ## Running
 ```bash
-npx swarmcode init <workspace-id> --redis redis://host:port
+npx -y swarmcode-mcp init <workspace-id> --redis redis://host:port
 ```
 
 ## Environment
